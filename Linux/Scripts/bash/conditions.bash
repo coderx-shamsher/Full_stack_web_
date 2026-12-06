@@ -31,21 +31,61 @@ echo ""
 #     echo "not equal!.."
 # fi
 
-## lets see logical operator now 
+## lets see logical operator now
 
-## and && -> both true then give true result 
-echo "" 
+## and && -> both true then give true result
+echo ""
 
 # read -rp "enter username : " Username
 # read -srp "enter password : " passwd
-# echo "" 
+# echo ""
 
 # if [[ "$Username" == "rody" && "$passwd" == "rody" ]]; then
-#     echo "checking...." 
+#     echo "checking...."
 #     sleep 2
-#     echo "welcome" 
+#     echo "welcome"
 # else
-#    echo "checking...." 
+#    echo "checking...."
 #     sleep 2
 #     echo "something wrong"
 # fi
+
+
+## if elif else
+
+declare -a nameDb
+
+nameDb=("rohan" "mandy" "cody" "martha" "rose")
+
+read -rp "enter your name " name
+
+if [[ "$name" == "${nameDb[0]}" ]]; then
+    echo " checking......"
+    sleep 2
+    echo "welcome $name"
+    
+elif [[ "$name" == "${nameDb[1]}"  ]]; then
+    echo " checking......"
+    sleep 2
+    echo "welcome $name"
+
+elif [[ "$name" == "${nameDb[2]}"  ]]; then
+    echo " checking......"
+    sleep 2
+    echo "welcome $name"
+
+elif [[ "$name" == "${nameDb[3]}"  ]]; then
+    echo " checking......"
+    sleep 2
+    echo "welcome $name"
+
+elif [[ "$name" == "${nameDb[4]}"  ]]; then
+    echo " checking......"
+    sleep 2
+    echo "welcome $name"
+    
+else
+    echo ""
+    sleep 2
+    echo "something wrong...."
+fi
